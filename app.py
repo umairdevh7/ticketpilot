@@ -6,6 +6,7 @@ ORDERS={
     "A124": {"status": "Processing", "item": "Keyboard"},
     "A125":{"status":"Shipped","item":"mouse"}
 }
+
 def lookup_order_status(order_id:str) ->dict:
     order = ORDERS.get(order_id.upper())
     if order is None:
@@ -32,7 +33,7 @@ tools = [{
 }]
 messages = [
     {"role": "system", "content": "You are a support assistant. State only facts returned by tools. Do not offer information or actions you have no tool for."},
-    {"role": "user", "content": "What's the status of order A155?"},
+    {"role": "user", "content": "What's the status of order A123?"},
 ]
 response = client.chat.completions.create(
     model="openai/gpt-oss-20b",
