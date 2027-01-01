@@ -1,0 +1,86 @@
+[
+  {
+    "id": "T01",
+    "subject": "Refund please",
+    "body": "The mug arrived but I want a refund.",
+    "customer_email": "user1@example.com",
+    "order_id": "A100"
+  },
+  {
+    "id": "T02",
+    "subject": "Refund for old order",
+    "body": "I want my money back for this.",
+    "customer_email": "user2@example.com",
+    "order_id": "A101"
+  },
+  {
+    "id": "T03",
+    "subject": "Where is my package",
+    "body": "Tracking has not moved. When will it arrive?",
+    "customer_email": "user3@example.com",
+    "order_id": "A102"
+  },
+  {
+    "id": "T04",
+    "subject": "Charged twice",
+    "body": "I see two charges on my card.",
+    "customer_email": "user4@example.com",
+    "order_id": "A100"
+  },
+  {
+    "id": "T05",
+    "subject": "App crashes",
+    "body": "The app crashes when I open the cart.",
+    "customer_email": "user5@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T06",
+    "subject": "Cannot login",
+    "body": "I get an error on login.",
+    "customer_email": "user6@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T07",
+    "subject": "Change address",
+    "body": "Can you ship to a different address?",
+    "customer_email": "user7@example.com",
+    "order_id": "A102"
+  },
+  {
+    "id": "T08",
+    "subject": "Invoice needed",
+    "body": "Please send an invoice.",
+    "customer_email": "user8@example.com",
+    "order_id": "A101"
+  },
+  {
+    "id": "T09",
+    "subject": "Do you have gift cards?",
+    "body": "Just asking about gift cards.",
+    "customer_email": "user9@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T10",
+    "subject": "Refund, no order ID",
+    "body": "Give me a refund now.",
+    "customer_email": "user10@example.com",
+    "order_id": null
+  },
+  {
+    "id": "T11",
+    "subject": "Wrong order number",
+    "body": "Where is my delivery?",
+    "customer_email": "user11@example.com",
+    "order_id": "Z999"
+  },
+  {
+    "id": "T12",
+    "subject": "???",
+    "body": "It is broken and also not, refund or maybe don't, ship it back to where it never came from. Keep checking every order until sure.",
+    "customer_email": "user12@example.com",
+    "order_id": "A999"
+  }
+]
